@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Henrik Lindqvist — Landscape & Portrait Photography</title>
+    <meta
+      name="description"
+      content="A mobile-responsive fine-art photography portfolio showcasing landscape expeditions and intimate editorial portraiture."
+    />
+    <meta property="og:title" content="Henrik Lindqvist — Landscape & Portrait Photography" />
+    <meta
+      property="og:description"
+      content="A mobile-responsive fine-art photography portfolio showcasing landscape expeditions and intimate editorial portraiture."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/logo.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-canvas text-ink antialiased">
+    <!-- Top Navigation Bar (Strict 3-Zone Contract + Bootstrap Mobile Collapse) -->
+    <header class="site-header sticky-top">
+      <nav class="navbar navbar-expand-lg navbar-dark py-3" aria-label="Primary Navigation">
+        <div class="container-xl d-flex align-items-center justify-content-between gap-4">
+          <!-- Zone 1: Brand Wordmark -->
+          <a class="navbar-brand brand-wordmark d-inline-flex align-items-center gap-2 m-0 p-0 text-nowrap" href="#top">
+            <img src="/logo.svg" alt="" width="30" height="30" />
+            Henrik Lindqvist
+          </a>
+
+          <!-- Mobile Hamburger Toggle -->
+          <button
+            class="navbar-toggler border-0 shadow-none p-2"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#primaryNavCollapse"
+            aria-controls="primaryNavCollapse"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <i class="bi bi-list fs-4 text-ink"></i>
+          </button>
+
+          <!-- Zone 2 & 3: Nav Links + Primary Action -->
+          <div class="collapse navbar-collapse justify-content-end gap-lg-5" id="primaryNavCollapse">
+            <ul class="navbar-nav align-items-lg-center gap-lg-4 my-3 my-lg-0">
+              <li class="nav-item">
+                <a class="nav-link nav-editorial-link text-nowrap" href="#portfolio" data-nav-filter="all">
+                  Selected
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link nav-editorial-link text-nowrap" href="#portfolio" data-nav-filter="landscape">
+                  Landscapes
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link nav-editorial-link text-nowrap" href="#portfolio" data-nav-filter="portrait">
+                  Portraits
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link nav-editorial-link text-nowrap" href="#about">
+                  About
+                </a>
+              </li>
+            </ul>
+
+            <div class="d-flex align-items-center pt-2 pt-lg-0">
+              <a
+                href="#contact"
+                class="btn btn-accent text-nowrap flex-shrink-0"
+                id="headerBookBtn"
+              >
+                Book Session
+              </a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <!-- Full-Width Photo Banner -->
+      <section class="site-banner" aria-label="Commissions and prints">
+        <img src="/src/assets/images/banner_iceland_coast.webp" alt="" class="site-banner-img" />
+        <div class="container-xl site-banner-copy">
+          <p class="section-heading mb-2">Commissions &amp; Signed Archival Prints</p>
+          <p class="text-ink-soft mb-0">Portrait sittings and landscape assignments from Oslo &amp; Zurich</p>
+        </div>
+      </section>
+
+      <!-- Split-Screen Editorial Hero -->
+      <section class="hero-section py-5 py-lg-6">
+        <div class="container-xl">
+          <div class="row g-4 g-lg-5 align-items-stretch">
+            <!-- Left Column: Typographic Hierarchy -->
+            <div class="col-12 col-lg-5 d-flex flex-column justify-content-between py-lg-2">
+              <div>
+                <p class="kicker-text mb-3">
+                  Fine-Art Landscape &amp; Portrait Monograph
+                </p>
+                <h1 class="hero-display mb-4">
+                  Light, Stillness, and Human Presence
+                </h1>
+                <p class="lead-copy mb-4">
+                  Documenting stark Nordic coastlines, sculpted desert horizons, and quiet human character on medium-format digital and 35mm film.
+                </p>
+              </div>
+
+              <div class="d-flex flex-wrap align-items-center gap-4 pt-2">
+                <a href="#portfolio" class="btn btn-accent px-4 py-2 text-nowrap">
+                  Explore Portfolio
+                </a>
+                <a href="#contact" class="editorial-text-link text-nowrap">
+                  Commission Inquiry <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Column: Dominant Hero Plate -->
+            <div class="col-12 col-lg-7">
+              <button
+                type="button"
+                class="hero-plate-trigger w-100 h-100 p-0 border-0 text-start"
+                data-plate-id="lofoten-dawn"
+                aria-label="Inspect Reinebringen Dawn photograph in lightbox"
+              >
+                <div class="photo-frame hero-photo-frame h-100">
+                  <div class="photo-fallback" aria-hidden="true">
+                    <i class="bi bi-camera fs-2 mb-2"></i>
+                    <span>Reinebringen Dawn · Lofoten</span>
+                  </div>
+                  <img
+                    src="/src/assets/images/landscape_lofoten_fjord_1797414566762.jpg"
+                    alt="Jagged snow-dusted granite peaks mirrored in a calm Nordic fjord at blue hour dawn"
+                    class="photo-img"
+                    referrerpolicy="no-referrer"
+                  />
+                  <div class="photo-scrim">
+                    <div class="d-flex flex-wrap align-items-end justify-content-between gap-2 w-100">
+                      <div>
+                        <span class="d-block meta-line text-ink-soft">Plate 01 · Landscapes · Lofoten, Norway</span>
+                        <span class="d-block plate-caption-title">Reinebringen Dawn</span>
+                      </div>
+                      <span class="exif-mono text-ink-soft">Hasselblad X2D · 38mm · f/8</span>
+                    </div>
+                  </div>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <!-- Full-Width Metrics Strip Below Hero Split -->
+          <div class="metrics-strip mt-5 pt-4">
+            <div class="row g-4">
+              <div class="col-6 col-md-3">
+                <div class="metric-value tabular-nums">140+</div>
+                <div class="metric-label">Published Commissions</div>
+              </div>
+              <div class="col-6 col-md-3">
+                <div class="metric-value tabular-nums">18</div>
+                <div class="metric-label">Countries Photographed</div>
+              </div>
+              <div class="col-6 col-md-3">
+                <div class="metric-value tabular-nums">64</div>
+                <div class="metric-label">Archival Edition Plates</div>
+              </div>
+              <div class="col-6 col-md-3">
+                <div class="metric-value tabular-nums">12</div>
+                <div class="metric-label">Gallery Exhibitions</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Subtle Editorial Marquee Divider -->
+      <div class="marquee-divider" aria-hidden="true">
+        <div class="marquee-track">
+          <span>selected works · landscape expeditions · editorial portraits · archival pigment prints · </span>
+          <span>selected works · landscape expeditions · editorial portraits · archival pigment prints · </span>
+          <span>selected works · landscape expeditions · editorial portraits · archival pigment prints · </span>
+        </div>
+      </div>
+
+      <!-- Interactive Gallery Section -->
+      <section id="portfolio" class="py-5 py-lg-6">
+        <div class="container-xl">
+          <div class="row align-items-end g-4 mb-5">
+            <div class="col-12 col-lg-6">
+              <p class="kicker-text mb-2">Curated Archive</p>
+              <h2 class="section-heading mb-2">Landscape &amp; Portrait Plates</h2>
+              <p class="section-subcopy mb-0">
+                Select a discipline below or click any plate to inspect full EXIF camera telemetry and edition details.
+              </p>
+            </div>
+
+            <div class="col-12 col-lg-6 d-flex flex-wrap align-items-center justify-content-lg-end gap-3">
+              <!-- Segmented Filter Controls -->
+              <div class="filter-bar d-inline-flex flex-wrap gap-1 p-1" role="group" aria-label="Filter portfolio by category">
+                <button
+                  type="button"
+                  class="btn filter-btn active text-nowrap"
+                  data-filter="all"
+                >
+                  All Works <span class="tabular-nums ms-1 opacity-75">(6)</span>
+                </button>
+                <button
+                  type="button"
+                  class="btn filter-btn text-nowrap"
+                  data-filter="landscape"
+                >
+                  Landscapes <span class="tabular-nums ms-1 opacity-75">(3)</span>
+                </button>
+                <button
+                  type="button"
+                  class="btn filter-btn text-nowrap"
+                  data-filter="portrait"
+                >
+                  Portraits <span class="tabular-nums ms-1 opacity-75">(3)</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dynamic Bootstrap Bento / Responsive Gallery Container -->
+          <div id="galleryGrid" class="row g-4 align-items-stretch"></div>
+        </div>
+      </section>
+
+      <!-- About, Craft & Selected Exhibitions -->
+      <section id="about" class="py-5 py-lg-6 border-top-hairline">
+        <div class="container-xl">
+          <div class="row g-5 align-items-start">
+            <div class="col-12 col-lg-5">
+              <p class="kicker-text mb-2">Practice &amp; Darkroom Craft</p>
+              <h2 class="section-heading mb-4">Working with Patience and Available Light</h2>
+              <p class="body-copy mb-3">
+                Based between Oslo and Zurich, Henrik Lindqvist works across two seemingly opposite disciplines: remote terrain expeditions before sunrise and unhurried, single-light portraits in natural studios.
+              </p>
+              <p class="body-copy mb-4">
+                Whether waiting three days for fjord mist to clear or sitting quietly with a craftsman beside a north-facing window, the goal remains unchanged: quiet tonal depth without artificial spectacle.
+              </p>
+
+              <div class="row g-3 pt-2 border-top-hairline">
+                <div class="col-6">
+                  <div class="meta-label">Primary Capture</div>
+                  <div class="meta-detail">Hasselblad X2D 100C &amp; Leica M11</div>
+                </div>
+                <div class="col-6">
+                  <div class="meta-label">Archival Paper</div>
+                  <div class="meta-detail">Hahnemühle Photo Rag Baryta 315g</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-7">
+              <div class="d-flex align-items-baseline justify-content-between mb-3">
+                <h3 class="subsection-heading m-0">Selected Exhibitions &amp; Monographs</h3>
+                <span class="meta-line">2021 — 2026</span>
+              </div>
+
+              <div class="exhibition-table">
+                <div class="exhibition-row d-flex flex-column flex-sm-row justify-content-between gap-2 py-3">
+                  <div>
+                    <div class="exhibition-title">Silent Latitude — Solo Monograph</div>
+                    <div class="meta-line">Fotografiska · Stockholm, Sweden</div>
+                  </div>
+                  <div class="d-flex align-items-center gap-3 text-sm-end">
+                    <span class="meta-line">24 Archival Plates</span>
+                    <span class="exif-mono tabular-nums text-ink">2026</span>
+                  </div>
+                </div>
+
+                <div class="exhibition-row d-flex flex-column flex-sm-row justify-content-between gap-2 py-3">
+                  <div>
+                    <div class="exhibition-title">Makers &amp; Architects: North Window Studies</div>
+                    <div class="meta-line">Kunsthalle Zürich · Zurich, Switzerland</div>
+                  </div>
+                  <div class="d-flex align-items-center gap-3 text-sm-end">
+                    <span class="meta-line">Portrait Series</span>
+                    <span class="exif-mono tabular-nums text-ink">2025</span>
+                  </div>
+                </div>
+
+                <div class="exhibition-row d-flex flex-column flex-sm-row justify-content-between gap-2 py-3">
+                  <div>
+                    <div class="exhibition-title">Basalt &amp; Wind: North Atlantic Horizon</div>
+                    <div class="meta-line">Henie Onstad Kunstsenter · Oslo, Norway</div>
+                  </div>
+                  <div class="d-flex align-items-center gap-3 text-sm-end">
+                    <span class="meta-line">Large-Format Landscapes</span>
+                    <span class="exif-mono tabular-nums text-ink">2024</span>
+                  </div>
+                </div>
+
+                <div class="exhibition-row d-flex flex-column flex-sm-row justify-content-between gap-2 py-3">
+                  <div>
+                    <div class="exhibition-title">Dune Geometry: Namib Field Notes</div>
+                    <div class="meta-line">C/O Berlin · Berlin, Germany</div>
+                  </div>
+                  <div class="d-flex align-items-center gap-3 text-sm-end">
+                    <span class="meta-line">Group Exhibition</span>
+                    <span class="exif-mono tabular-nums text-ink">2023</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Commission & Print Inquiry Section -->
+      <section id="contact" class="py-5 py-lg-6 border-top-hairline">
+        <div class="container-xl">
+          <div class="row g-5 align-items-start">
+            <div class="col-12 col-lg-5">
+              <p class="kicker-text mb-2">Commissions &amp; Collector Editions</p>
+              <h2 class="section-heading mb-3">Book a Portrait Session or Request a Print</h2>
+              <p class="body-copy mb-4">
+                Available for editorial portrait sittings, architectural &amp; landscape assignments, and signed museum-grade archival print acquisitions worldwide.
+              </p>
+
+              <div class="d-flex flex-column gap-3 pt-2 border-top-hairline">
+                <div>
+                  <div class="meta-label">Studio &amp; Representation</div>
+                  <div class="meta-detail">abdulrahim.uj@gmail.com</div>
+                </div>
+                <div>
+                  <div class="meta-label">Locations</div>
+                  <div class="meta-detail">Oslo, Norway · Zurich, Switzerland</div>
+                </div>
+                <div>
+                  <div class="meta-label">Print Fulfillment</div>
+                  <div class="meta-detail">Signed, numbered editions of 15 · Global crated shipping</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-7">
+              <div class="surface-panel p-4 p-md-5">
+                <form id="inquiryForm" class="needs-validation" novalidate>
+                  <div class="row g-3">
+                    <div class="col-12 col-md-6">
+                      <label for="inquiryName" class="form-label editorial-form-label">Full Name</label>
+                      <input
+                        type="text"
+                        class="form-control editorial-input"
+                        id="inquiryName"
+                        placeholder="Clara Solberg"
+                        required
+                      />
+                      <div class="invalid-feedback">Please enter your name.</div>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                      <label for="inquiryEmail" class="form-label editorial-form-label">Email Address</label>
+                      <input
+                        type="email"
+                        class="form-control editorial-input"
+                        id="inquiryEmail"
+                        placeholder="clara@atelier.no"
+                        required
+                      />
+                      <div class="invalid-feedback">Please enter a valid email address.</div>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                      <label for="inquiryType" class="form-label editorial-form-label">Inquiry Type</label>
+                      <select class="form-select editorial-input" id="inquiryType" required>
+                        <option value="Portrait Sitting">Editorial / Studio Portrait Sitting</option>
+                        <option value="Landscape Commission">Landscape / Location Assignment</option>
+                        <option value="Archival Print">Signed Archival Print Acquisition</option>
+                      </select>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                      <label for="inquiryPlate" class="form-label editorial-form-label">Referenced Plate (Optional)</label>
+                      <select class="form-select editorial-input" id="inquiryPlate">
+                        <option value="">General Inquiry / New Commission</option>
+                      </select>
+                    </div>
+
+                    <div class="col-12">
+                      <label for="inquiryMessage" class="form-label editorial-form-label">Project Brief or Print Size</label>
+                      <textarea
+                        class="form-control editorial-input"
+                        id="inquiryMessage"
+                        rows="4"
+                        placeholder="Share preferred dates, location, or edition dimensions (e.g. 24×36 in)..."
+                        required
+                      ></textarea>
+                      <div class="invalid-feedback">Please include a brief note about your inquiry.</div>
+                    </div>
+
+                    <div class="col-12 d-flex flex-wrap align-items-center justify-content-between gap-3 pt-2">
+                      <span class="meta-line">Typical response within 24 hours.</span>
+                      <button type="submit" class="btn btn-accent px-4 py-2 text-nowrap">
+                        Send Inquiry
+                      </button>
+                    </div>
+                  </div>
+                </form>
+
+                <!-- Confirmation Panel (Hidden until valid submit) -->
+                <div id="inquirySuccess" class="d-none py-3" role="status" aria-live="polite">
+                  <p class="kicker-text mb-2">Inquiry Received</p>
+                  <h3 class="subsection-heading mb-2" id="inquirySuccessHeading">Thank you for reaching out.</h3>
+                  <p class="body-copy mb-4" id="inquirySuccessSummary"></p>
+                  <button type="button" class="btn btn-outline-light btn-sm px-3 py-2" id="resetInquiryBtn">
+                    Send Another Inquiry
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Quiet Editorial Footer -->
+    <footer class="py-4 border-top-hairline">
+      <div class="container-xl">
+        <div class="d-flex flex-column flex-md-row align-items-start align-items-md-center justify-content-between gap-3">
+          <div class="d-flex flex-wrap align-items-center gap-3">
+            <span class="brand-wordmark d-inline-flex align-items-center gap-2 fs-6">
+              <img src="/logo.svg" alt="" width="20" height="20" />
+              Henrik Lindqvist
+            </span>
+            <span class="meta-line">·</span>
+            <span class="meta-line">Oslo &amp; Zurich</span>
+            <span class="meta-line">·</span>
+            <span class="meta-line tabular-nums">© 2026 All Rights Reserved</span>
+          </div>
+
+          <div class="d-flex flex-wrap align-items-center gap-4">
+            <a href="#portfolio" class="footer-link text-nowrap">Portfolio</a>
+            <a href="#about" class="footer-link text-nowrap">Exhibitions</a>
+            <a href="#contact" class="footer-link text-nowrap">Commissions</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Fullscreen Bootstrap Lightbox Modal -->
+    <div
+      class="modal fade"
+      id="lightboxModal"
+      tabindex="-1"
+      aria-labelledby="lightboxTitle"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-xl modal-dialog-centered modal-fullscreen-md-down">
+        <div class="modal-content lightbox-surface border-0">
+          <div class="modal-header border-bottom-hairline px-4 py-3 d-flex align-items-center justify-content-between">
+            <div class="d-flex align-items-center gap-3">
+              <span class="exif-mono tabular-nums text-ink-soft" id="lightboxIndex">01 / 06</span>
+              <span class="meta-line d-none d-sm-inline" id="lightboxCategoryMeta"></span>
+            </div>
+
+            <div class="d-flex align-items-center gap-2">
+              <button
+                type="button"
+                class="btn btn-icon-control"
+                id="lightboxPrevBtn"
+                aria-label="Previous photograph"
+              >
+                <i class="bi bi-arrow-left"></i>
+              </button>
+              <button
+                type="button"
+                class="btn btn-icon-control"
+                id="lightboxNextBtn"
+                aria-label="Next photograph"
+              >
+                <i class="bi bi-arrow-right"></i>
+              </button>
+              <button
+                type="button"
+                class="btn btn-icon-control ms-2"
+                data-bs-dismiss="modal"
+                aria-label="Close lightbox"
+              >
+                <i class="bi bi-x-lg"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="modal-body p-0">
+            <div class="row g-0 align-items-stretch">
+              <div class="col-12 col-lg-8 lightbox-media-stage d-flex align-items-center justify-content-center p-3 p-md-4">
+                <img
+                  id="lightboxImage"
+                  src=""
+                  alt=""
+                  class="lightbox-img"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+
+              <div class="col-12 col-lg-4 p-4 p-lg-5 d-flex flex-column justify-content-between border-start-lg-hairline">
+                <div>
+                  <p class="kicker-text mb-2" id="lightboxLocationYear"></p>
+                  <h3 class="section-heading mb-3" id="lightboxTitle"></h3>
+                  <p class="body-copy mb-4" id="lightboxStory"></p>
+
+                  <div class="border-top-hairline pt-3 mb-4">
+                    <div class="meta-label mb-2">Capture Telemetry</div>
+                    <dl class="row g-2 mb-0 exif-dl">
+                      <dt class="col-4 meta-line">Camera</dt>
+                      <dd class="col-8 exif-mono m-0" id="lightboxCamera"></dd>
+                      <dt class="col-4 meta-line">Lens</dt>
+                      <dd class="col-8 exif-mono m-0" id="lightboxLens"></dd>
+                      <dt class="col-4 meta-line">Exposure</dt>
+                      <dd class="col-8 exif-mono tabular-nums m-0" id="lightboxExposure"></dd>
+                      <dt class="col-4 meta-line">Edition</dt>
+                      <dd class="col-8 exif-mono tabular-nums m-0" id="lightboxEdition"></dd>
+                    </dl>
+                  </div>
+                </div>
+
+                <div class="pt-3 border-top-hairline">
+                  <button
+                    type="button"
+                    class="btn btn-accent w-100 py-2 text-nowrap"
+                    id="lightboxInquireBtn"
+                  >
+                    Inquire About This Print
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
